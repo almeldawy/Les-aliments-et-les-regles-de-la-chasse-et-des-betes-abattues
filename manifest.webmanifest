@@ -1,0 +1,44 @@
+{
+  "id": "./",
+  "name": "Les aliments et les règles de la chasse et des bêtes abattues",
+  "short_name": "Al-Atʿima",
+  "description": "Traduction française intégrale de « Al-Atʿima wa ahkâm as-sayd wa adh-dhabâ'ih » du Cheikh Sâlih ibn Fawzân Al-Fawzân, lisible hors connexion.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1f4b43",
+  "background_color": "#f7f3ea",
+  "categories": [
+    "books",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
